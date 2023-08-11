@@ -4,7 +4,7 @@
 
 ### Currently there are 34 different functions to encode and decode messages. Below you will find descriptions and references to each function.
 
-## Cipher functions:
+## Cipher functions
 
 1. ***caesar_cipher*** accepts 3 arguments and 1 optional argument:
     - Required arguments:
