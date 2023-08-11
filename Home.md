@@ -206,7 +206,7 @@
         - __key_number__ - a number, that enciphers provided text even more (default value - _0_ - makes this function return only the enciphered number string. Read References[20] for more information),
         - __spare_positions__ - list of 2 integers with values between 1 and 9 including, that specifies where the bland spots should be (Read References[20] for more information).
 
-## **Other useful functions from the module:**
+## **Other useful functions from the module**
 - ***print_available_alphabets*** - accepts no arguments, prints all available alphabet names with corresponding values.
 
 ## References
